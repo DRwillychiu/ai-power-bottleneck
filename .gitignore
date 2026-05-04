@@ -1,0 +1,19 @@
+node_modules/
+dist/
+.astro/
+.env
+.env.local
+.DS_Store
+*.log
+
+# Editor
+.vscode/
+.idea/
+
+# Astro
+site/.astro/
+site/dist/
+site/node_modules/
+
+# Daily inbox files are machine-generated; only the directory structure is committed
+data/inbox/2*.json
