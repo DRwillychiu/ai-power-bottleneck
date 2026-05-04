@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Region",
+  "type": "object",
+  "required": ["id", "name", "key_markets", "summary"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z-]+$" },
+    "name": { "type": "string" },
+    "name_zh": { "type": "string" },
+    "key_markets": {
+      "type": "array",
+      "items": { "type": "string" },
+      "minItems": 1
+    },
+    "summary": { "type": "string" }
+  },
+  "additionalProperties": false
+}

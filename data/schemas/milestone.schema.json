@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Milestone",
+  "type": "object",
+  "required": ["id", "year", "region_id", "title", "description", "severity"],
+  "properties": {
+    "id": { "type": "string" },
+    "year": { "type": "integer" },
+    "year_range": {
+      "type": "array",
+      "items": { "type": "integer" },
+      "minItems": 2,
+      "maxItems": 2,
+      "description": "Optional [start, end] range when the event spans multiple years"
+    },
+    "region_id": { "type": "string", "description": "References regions.json id, or 'global'" },
+    "title": { "type": "string" },
+    "description": { "type": "string" },
+    "severity": { "type": "string", "enum": ["info", "warning", "critical"] },
+    "source_ids": {
+      "type": "array",
+      "items": { "type": "string" }
+    }
+  },
+  "additionalProperties": false
+}

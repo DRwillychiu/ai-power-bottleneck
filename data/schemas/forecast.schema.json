@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Forecast",
+  "type": "object",
+  "required": ["id", "region_id", "metric", "year", "value", "scenario", "source_id", "published_date"],
+  "properties": {
+    "id": { "type": "string" },
+    "region_id": { "type": "string", "description": "References regions.json id, or 'global'" },
+    "metric": {
+      "type": "string",
+      "enum": ["demand_gw", "supply_gw", "gap_gw", "growth_pct", "queue_years", "buildout_years", "capex_usd_bn"]
+    },
+    "year": { "type": "integer", "minimum": 2024, "maximum": 2040 },
+    "value": { "type": "number" },
+    "unit": { "type": "string" },
+    "scenario": { "type": "string", "enum": ["base", "upside", "downside"] },
+    "source_id": { "type": "string" },
+    "published_date": { "type": "string", "format": "date" },
+    "notes": { "type": "string" }
+  },
+  "additionalProperties": false
+}

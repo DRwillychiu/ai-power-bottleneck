@@ -1,0 +1,50 @@
+[
+  {
+    "id": "goldman-2024-power-surge",
+    "title": "Generational growth: AI, data centers and the coming US power demand surge",
+    "publisher": "Goldman Sachs Research",
+    "authors": [],
+    "date": "2024-04-28",
+    "url": "",
+    "type": "research_report",
+    "access": "subscriber",
+    "verified": false,
+    "notes": "Source for ~165% global DC power growth by 2030. Title and date approximate from public references — confirm by pulling primary PDF and update url + verified."
+  },
+  {
+    "id": "morgan-stanley-2024-ai-power",
+    "title": "Morgan Stanley AI Power Demand vs Supply analysis (2028 outlook)",
+    "publisher": "Morgan Stanley Research",
+    "authors": [],
+    "date": "2024-09-01",
+    "url": "",
+    "type": "research_report",
+    "access": "subscriber",
+    "verified": false,
+    "notes": "Source for US 2028 base case (74 GW demand, gap figure ambiguous — see forecast notes). Exact title and publication date to confirm by pulling original note."
+  },
+  {
+    "id": "lbnl-2024-queues",
+    "title": "Queued Up: Characteristics of Power Plants Seeking Transmission Interconnection",
+    "publisher": "Lawrence Berkeley National Laboratory",
+    "authors": [],
+    "date": "2024-04-10",
+    "url": "",
+    "type": "government_data",
+    "access": "public",
+    "verified": false,
+    "notes": "Annual LBNL report on US generation interconnection queue characteristics. 2024 edition. URL pending — find on emp.lbl.gov."
+  },
+  {
+    "id": "tbd-transmission-buildout",
+    "title": "TBD — Primary citation for 3–10 year transmission build-out",
+    "publisher": "TBD",
+    "authors": [],
+    "date": "2025-01-01",
+    "url": "",
+    "type": "research_report",
+    "access": "public",
+    "verified": false,
+    "notes": "Placeholder — need primary source for 3–10 year transmission/substation build-out figure. Candidates: DOE National Transmission Needs Study (Oct 2023), FERC Order 2023, EEI grid investment reports."
+  }
+]

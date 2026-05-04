@@ -1,0 +1,98 @@
+[
+  {
+    "id": "gs-2030-global-growth",
+    "region_id": "global",
+    "metric": "growth_pct",
+    "year": 2030,
+    "value": 165,
+    "unit": "% vs 2023 baseline",
+    "scenario": "base",
+    "source_id": "goldman-2024-power-surge",
+    "published_date": "2024-04-28",
+    "notes": "Goldman Sachs Research base case — global data center power demand growth from 2023 baseline. AI workload share rises from <5% to ~19% of total DC power. TODO: pull primary PDF to confirm exact wording."
+  },
+  {
+    "id": "ms-2028-us-demand",
+    "region_id": "north-america",
+    "metric": "demand_gw",
+    "year": 2028,
+    "value": 74,
+    "unit": "GW",
+    "scenario": "base",
+    "source_id": "morgan-stanley-2024-ai-power",
+    "published_date": "2024-09-01",
+    "notes": "Morgan Stanley base case for US AI data center demand by 2028. User-cited figure; date and exact title to verify."
+  },
+  {
+    "id": "ms-2028-us-gap",
+    "region_id": "north-america",
+    "metric": "gap_gw",
+    "year": 2028,
+    "value": 49,
+    "unit": "GW",
+    "scenario": "base",
+    "source_id": "morgan-stanley-2024-ai-power",
+    "published_date": "2024-09-01",
+    "notes": "AMBIGUOUS — user stated '74 GW gap 49 GW'. Two readings: (A) demand 74, gap 49, implied supply 25; (B) demand 74, supply 49, implied gap 25. Currently encoded as reading A. RESOLVE BEFORE PUBLISHING by pulling original Morgan Stanley note."
+  },
+  {
+    "id": "na-grid-queue-typical",
+    "region_id": "north-america",
+    "metric": "queue_years",
+    "year": 2025,
+    "value": 4,
+    "unit": "years",
+    "scenario": "base",
+    "source_id": "lbnl-2024-queues",
+    "published_date": "2024-04-10",
+    "notes": "Range 3-5 years cited by user; LBNL Queued Up 2024 reports typical interconnection wait around 4 years (midpoint). Encode upside/downside variants if needed."
+  },
+  {
+    "id": "na-grid-queue-low",
+    "region_id": "north-america",
+    "metric": "queue_years",
+    "year": 2025,
+    "value": 3,
+    "unit": "years",
+    "scenario": "downside",
+    "source_id": "lbnl-2024-queues",
+    "published_date": "2024-04-10",
+    "notes": "Faster end of the cited 3-5 year hookup range."
+  },
+  {
+    "id": "na-grid-queue-high",
+    "region_id": "north-america",
+    "metric": "queue_years",
+    "year": 2025,
+    "value": 5,
+    "unit": "years",
+    "scenario": "upside",
+    "source_id": "lbnl-2024-queues",
+    "published_date": "2024-04-10",
+    "notes": "Slower end of the cited 3-5 year hookup range."
+  },
+  {
+    "id": "na-transmission-buildout-low",
+    "region_id": "north-america",
+    "metric": "buildout_years",
+    "year": 2025,
+    "value": 3,
+    "unit": "years",
+    "scenario": "downside",
+    "source_id": "tbd-transmission-buildout",
+    "published_date": "2025-01-01",
+    "notes": "Lower bound of cited 3-10 year range for transmission/substation/grid expansion. Replace source with primary citation (DOE National Transmission Needs Study, FERC, or EEI)."
+  },
+  {
+    "id": "na-transmission-buildout-high",
+    "region_id": "north-america",
+    "metric": "buildout_years",
+    "year": 2025,
+    "value": 10,
+    "unit": "years",
+    "scenario": "upside",
+    "source_id": "tbd-transmission-buildout",
+    "published_date": "2025-01-01",
+    "notes": "Upper bound of cited 3-10 year range for transmission/substation/grid expansion."
+  }
+]

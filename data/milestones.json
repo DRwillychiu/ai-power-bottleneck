@@ -1,0 +1,30 @@
+[
+  {
+    "id": "ms-2027-2028-hard-ceiling",
+    "year": 2027,
+    "year_range": [2027, 2028],
+    "region_id": "global",
+    "title": "Power becomes the binding constraint on AI scaling",
+    "description": "Multiple hyperscale AI campuses come online at full load while grid expansion remains years behind. Aggregate global gap estimated at tens of GW. Power and cooling shift from variables in the planning equation to hard ceilings on AI capacity expansion.",
+    "severity": "critical",
+    "source_ids": ["goldman-2024-power-surge", "morgan-stanley-2024-ai-power"]
+  },
+  {
+    "id": "ms-2030-bifurcation",
+    "year": 2030,
+    "region_id": "global",
+    "title": "Geographic bifurcation of AI compute",
+    "description": "If liquid cooling, HVDC, SOFC fuel cells, and SMR/hydrogen do not scale fast enough, AI data center build consolidates to a small set of regions with both grid headroom and cooling-favorable conditions. Hyperscalers redirect new builds offshore (Nordics, Middle East, Malaysia) where domestic permitting is faster than US queues.",
+    "severity": "warning",
+    "source_ids": ["goldman-2024-power-surge"]
+  },
+  {
+    "id": "ms-na-grid-queue-norm",
+    "year": 2025,
+    "region_id": "north-america",
+    "title": "3–5 year grid hookup wait becomes the norm",
+    "description": "New data center grid interconnection requests in PJM, MISO, and ERCOT routinely face 3–5 year wait times. Transmission and substation build-outs add another 3–10 years on top. The two queues compound — a project starting today may not see grid power before 2030.",
+    "severity": "warning",
+    "source_ids": ["lbnl-2024-queues", "tbd-transmission-buildout"]
+  }
+]

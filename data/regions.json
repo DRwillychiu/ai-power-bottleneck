@@ -1,0 +1,30 @@
+[
+  {
+    "id": "north-america",
+    "name": "North America",
+    "name_zh": "北美",
+    "key_markets": ["US", "Canada"],
+    "summary": "Largest absolute AI capex; grid hookup queue 3-5 years; hyperscaler concentration in Virginia (PJM), Texas (ERCOT), Arizona, increasingly Iowa/Wyoming for power-rich greenfield."
+  },
+  {
+    "id": "europe",
+    "name": "Europe",
+    "name_zh": "歐洲",
+    "key_markets": ["Ireland", "Netherlands", "Germany", "Nordics", "UK", "France"],
+    "summary": "Tightest moratoriums (Dublin, Amsterdam) plus highest power costs; Nordics absorb overflow via cold-climate + hydro/wind. Grid permitting bottleneck across DACH."
+  },
+  {
+    "id": "asia-pacific",
+    "name": "Asia-Pacific",
+    "name_zh": "亞太",
+    "key_markets": ["Japan", "Korea", "Singapore", "Malaysia", "India", "Taiwan"],
+    "summary": "Singapore moratorium pushed growth to Johor (Malaysia); Japan and Korea constrained by transmission and nuclear restart pace; India fast-growing but power-quality limited."
+  },
+  {
+    "id": "china",
+    "name": "China",
+    "name_zh": "中國",
+    "key_markets": ["China"],
+    "summary": "Separate regulatory regime; 'East Data West Compute' (东数西算) directs build to power-rich western provinces. Excluded from most Western forecasts."
+  }
+]

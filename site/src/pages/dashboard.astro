@@ -1,0 +1,29 @@
+---
+import Base from '../layouts/Base.astro';
+import Dashboard from '../components/Dashboard.tsx';
+import forecasts from '../../../data/forecasts.json';
+import regions from '../../../data/regions.json';
+import milestones from '../../../data/milestones.json';
+import sources from '../../../data/sources.json';
+---
+
+<Base title="Dashboard · AI Data Center Power Bottleneck Tracker">
+  <header class="border-b border-zinc-200">
+    <div class="mx-auto max-w-6xl px-6 py-6">
+      <a href="/" class="text-xs text-zinc-500 hover:text-zinc-700">← Home</a>
+      <h1 class="mt-2 text-3xl font-bold tracking-tight">Power Bottleneck Dashboard</h1>
+      <p class="mt-2 text-sm text-zinc-600">
+        Filter by region, metric, and scenario. Click a data row to see the source citation. Phase 1 prototype — current dataset is intentionally sparse, intended to prove the interaction loop end-to-end.
+      </p>
+    </div>
+  </header>
+  <main class="mx-auto max-w-6xl px-6 py-8">
+    <Dashboard
+      client:load
+      forecasts={forecasts}
+      regions={regions}
+      milestones={milestones}
+      sources={sources}
+    />
+  </main>
+</Base>
